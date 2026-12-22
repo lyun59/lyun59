@@ -27,6 +27,11 @@ Looking for quantitative research and trading internships · [LinkedIn](https://
 - **Pricing programs:** twelve tested C++ programs, from binomial trees to Monte Carlo with a control variate.
 - **Team project:** my part of a five-person Russell 3000 earnings event study, the market-data client.
 
+**[What Drives Coffee Quality?](https://github.com/lyun59/coffee-quality-drivers)**: cupping scores of 1,338 coffees graded by the Coffee Quality Institute, analyzed in R. I translate my course project into English, then audit and rebuild it.
+
+- **The audit:** the original silently dropped 19% of the samples and kept a coffee scored zero. Its perfect R² of 1 was an identity, since the total score is the sum of the ten attributes it used as predictors.
+- **The rebuild:** an exact variance decomposition of the score, and out-of-sample models of what else drives it. On held-out Arabica samples, country of origin explains 13% of the variation in score; adding altitude, processing, variety, defects and moisture raises that only to 18%.
+
 ## Toolkit
 
 Python (NumPy, pandas, SciPy, Matplotlib, pytest) · C/C++ · R · SQL · MATLAB · Git and GitHub Actions
