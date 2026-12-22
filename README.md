@@ -2,7 +2,7 @@
 
 I'm studying for an MS in Financial Engineering at NYU Tandon (expected December 2027), after a BS in Quantitative Finance at National Tsing Hua University in Taiwan. I work on derivatives and volatility research: implied-volatility smiles, hedging, and backtests that hold up out of sample and after trading costs.
 
-Looking for quantitative research and trading internships · [LinkedIn](https://www.linkedin.com/in/pei-yun-lee59/)
+Looking for quantitative research, trading and risk internships · [LinkedIn](https://www.linkedin.com/in/pei-yun-lee59/)
 
 ## Projects
 
@@ -21,6 +21,11 @@ Looking for quantitative research and trading internships · [LinkedIn](https://
 
 - **The audit:** the original backtest paired implied vols with the wrong strikes and filled at stale last-trade prices. With next-day fills, its Sharpe ratio falls from 19 to 1.5.
 - **The rebuild:** put–call-parity forwards, robust SABR calibration, noise and placebo benchmarks, and an out-of-sample test after costs.
+
+**[Forecasting Tail Risk in Semiconductor Stocks](https://github.com/lyun59/semiconductor-volatility-forecasting)**: daily Value-at-Risk and Expected Shortfall for NVIDIA, TSMC and Micron, backtested on 2,118 out-of-sample days per stock the way a bank validates a VaR model. I rebuild our two-person time-series course project as a tested R pipeline, then audit and extend it.
+
+- **The audit:** the original's OHIT trimming step tested the wrong variables, every FOMC date was a day late because the timestamps were in Taipei time, and failed fits were dropped, so the models were scored on different days.
+- **The rebuild:** skewed-t EGARCH against RiskMetrics, Gaussian GARCH and historical simulation, with Kupiec, Christoffersen, Basel traffic-light and Expected Shortfall tests. Fat tails decide the 99% VaR: NVDA has 21 exceptions against 21.2 expected, while both Gaussian models fail at 99% for all three stocks. The macro and market factors OHIT selects add nothing out of sample.
 
 **[Computational Finance in C++](https://github.com/lyun59/computational-finance-cpp)**: coursework for NYU's Financial Computing (FRE-GY 6883).
 
